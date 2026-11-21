@@ -3,14 +3,11 @@
 ! ---------- Copilot ----------
 copilot.microsoft.com##.text-xs.text-foreground-550
 copilot.microsoft.com##.dark\:bg-black\/10.shadow-xs.p-4.bg-white\/10.rounded-2xl.gap-2\.5.items-center.flex-row.max-w-md.flex.relative
-
 ! ---------- Medium ----------
 ahtishamdogar.medium.com##.e.wh.wg.wf.we.wd
-
 ! ---------- Urlebird ----------
 urlebird.com##.video-overlay-aads-frame
 urlebird.com###video-overlay-aads-close
-
 ! ---------- Facebook ----------
 www.facebook.com##.x1egiwwb.xwjw6zi.x10wlt62.x6ikm8r
 www.facebook.com##.xg6iff7.x1c4vz4f.xl56j7k.xdt5ytf.x78zum5.x9f619.x1qjc9v5.__fb-light-mode
@@ -21,37 +18,33 @@ www.facebook.com##.x2b8uid.xzsf02u.x1xlr1w8.x1qb5hxa.xngnso2.xw06pyt.xudqn12.x19
 www.facebook.com##.xejc82c.x8hos8a.x1cnzs8.x6s0dn4.xifccgj.x4cne27.xw01apr.x1ws5yxj.x18d9i69.x1g0dm76.xpdmqnj.x1q0g3np.xozqiw3.xl56j7k.x1n2onr6.x2lah0s.x78zum5.x1ja2u2z.x9f619
 www.facebook.com##.x1u8a7rm.x8hos8a.xixxii4.x1g0dm76.x1s14bel.xpdmqnj.x1xy6bms.x1o0tod.xtijo5x.x9f619.xayqjjm.x1ey2m1c.x2bj2ny.x193iq5w.x2lah0s.xdt5ytf.x78zum5
 www.facebook.com##.bottom.fixed-container.m
-
 ! ---------- Instagram ----------
-www.instagram.com##.xluoswm.xkyogvf.x1p52sp3.x51soum.xyk3r29.xggnzti.x11y6td3.x11ajlmh.xvrrbal.x5fp0pe.x1odjw0f.xw2csxc.xb88tzc.x7r02ix
-www.instagram.com##.x1jfb8zj.x1qrby5j.x1n2onr6.x7ja8zs.x1t2pt76.x1lytzrv.xedcshv.xarpa2k.x3igimt.x12ejxvf.xaigb6o.x1beo9mf.x1h91t0o.x4k7w5x.x1uvtmcs > .xl56j7k.x1iyjqo2.xdt5ytf.x78zum5.x9f619.x1qjc9v5
-www.instagram.com##.x1jfb8zj.x1qrby5j.x1n2onr6.x7ja8zs.x1t2pt76.x1lytzrv.xedcshv.xarpa2k.x3igimt.x12ejxvf.xaigb6o.x1beo9mf.x1h91t0o.x4k7w5x.x1uvtmcs
-www.instagram.com##.x1ja2u2z.x1n2onr6.x9f619 > .x1n2onr6.xippug5.xg6iff7.xdt5ytf.x78zum5 > .x1h0vfkc.x13vifvy.xixxii4.x1o0tod.xtijo5x.x1ey2m1c
-www.instagram.com##.x1ja2u2z.x1n2onr6.x9f619 > .x1n2onr6.xippug5.xg6iff7.xdt5ytf.x78zum5
-www.instagram.com###scrollview > .x1n2onr6.xippug5.xg6iff7.xdt5ytf.x78zum5 > .x1h0vfkc.x13vifvy.xixxii4.x1o0tod.xtijo5x.x1ey2m1c
-www.instagram.com###scrollview > .x1n2onr6.xippug5.xg6iff7.xdt5ytf.x78zum5
-www.instagram.com##.xzkaem6.x1n2onr6 > .xjx87ck.x1yqm8si.xfk6m8.xh8yej3.x13vifvy.x1rohswg.xixxii4.x1odjw0f.xw2csxc.x1o0tod.x5yr21d.x1pq812k.x1ja2u2z.x9f619
-www.instagram.com##.x1h0vfkc.x13vifvy.xixxii4.x1o0tod.xtijo5x.x1ey2m1c
-
+ www.instagram.com##.xluoswm.xkyogvf.x1p52sp3.x51soum.xyk3r29.xggnzti.x11y6td3.x11ajlmh.xvrrbal.x5fp0pe.x1odjw0f.xw2csxc.xb88tzc.x7r02ix
+ www.instagram.com##.x1jfb8zj.x1qrby5j.x1n2onr6.x7ja8zs.x1t2pt76.x1lytzrv.xedcshv.xarpa2k.x3igimt.x12ejxvf.xaigb6o.x1beo9mf.x1h91t0o.x4k7w5x.x1uvtmcs > .xl56j7k.x1iyjqo2.xdt5ytf.x78zum5.x9f619.x1qjc9v5
+ www.instagram.com##.x1jfb8zj.x1qrby5j.x1n2onr6.x7ja8zs.x1t2pt76.x1lytzrv.xedcshv.xarpa2k.x3igimt.x12ejxvf.xaigb6o.x1beo9mf.x1h91t0o.x4k7w5x.x1uvtmcs
+ www.instagram.com##.x1ja2u2z.x1n2onr6.x9f619 > .x1n2onr6.xippug5.xg6iff7.xdt5ytf.x78zum5 > .x1h0vfkc.x13vifvy.xixxii4.x1o0tod.xtijo5x.x1ey2m1c
+ www.instagram.com##.x1ja2u2z.x1n2onr6.x9f619 > .x1n2onr6.xippug5.xg6iff7.xdt5ytf.x78zum5
+ www.instagram.com###scrollview > .x1n2onr6.xippug5.xg6iff7.xdt5ytf.x78zum5 > .x1h0vfkc.x13vifvy.xixxii4.x1o0tod.xtijo5x.x1ey2m1c
+ www.instagram.com###scrollview > .x1n2onr6.xippug5.xg6iff7.xdt5ytf.x78zum5
+ www.instagram.com##.xzkaem6.x1n2onr6 > .xjx87ck.x1yqm8si.xfk6m8.xh8yej3.x13vifvy.x1rohswg.xixxii4.x1odjw0f.xw2csxc.x1o0tod.x5yr21d.x1pq812k.x1ja2u2z.x9f619
+ www.instagram.com##.x1h0vfkc.x13vifvy.xixxii4.x1o0tod.xtijo5x.x1ey2m1c
+ ! Nov 3, 2026 https://www.instagram.com
+# www.instagram.com###scrollview > .x1n2onr6.xippug5.xg6iff7.xdt5ytf.x78zum5
+# www.instagram.com##div.xzkaem6.x1n2onr6 > .xjx87ck.x1yqm8si.xfk6m8.xh8yej3.x13vifvy.x1rohswg.xixxii4.x1odjw0f.xw2csxc.x1o0tod.x5yr21d.x1pq812k.x1ja2u2z.x9f619
 ! ---------- TikTok ----------
 www.tiktok.com##.video-details__banner-ads
-
 ! ---------- Reddit ----------
 www.reddit.com##.p-lg.justify-center.items-center.flex-col.w-1\/2.flex
 www.reddit.com##.w-\[720px\].min-h-\[480px\].flex
 www.reddit.com###desktop-dynamic-upsell-dialog
-
 ! ---------- Outlook ----------
 outlook.live.com##.LBktY > .GssDD > .z0duZ
 outlook.live.com##.LBktY > .GssDD
-
 ! ---------- Brave Search ----------
 search.brave.com##.svelte-17pwp0o.ask-history-info
-
 ! ---------- Metacritic ----------
 www.metacritic.com##.bt-sw-modal
 www.metacritic.com##.bt-sw-container
-
 ! ---------- Gemini ----------
 gemini.google.com##.ng-star-inserted.gem-banner-container
 gemini.google.com##.ng-star-inserted.lm-theme.ng-tns-c4244309561-2
@@ -74,9 +67,16 @@ gemini.google.com##.ng-star-inserted.lm-theme.ng-tns-c2428457448-2
 gemini.google.com##.ng-star-inserted.lm-theme.ng-tns-c313641666-2
 gemini.google.com##.ng-star-inserted.lm-theme.ng-tns-c966490618-2
 gemini.google.com##.ng-star-inserted.lm-theme.ng-tns-c2132388412-2
+gemini.google.com##.ng-star-inserted.lm-theme.ng-tns-c57607732-2
+gemini.google.com##.ng-star-inserted.lm-theme.ng-tns-c2054073472-3
+gemini.google.com##.ng-star-inserted.lm-theme.ng-tns-c1515920701-2
+gemini.google.com##.ng-star-inserted.lm-theme.ng-tns-c4200555056-2
+gemini.google.com##.ng-star-inserted.lm-theme.ng-tns-c1634826303-2
+gemini.google.com##.ng-star-inserted.lm-theme.ng-tns-c386236001-2
+gemini.google.com##.ng-star-inserted.ng-tns-c96789054-2.lm-theme
 gemini.google.com##.ng-star-inserted.lm-theme.ng-tns-c2166853462-2
-gemini.google.com##.ng-star-inserted.lm-theme.ng-tns-c2166853462-2
-
+gemini.google.com##.ng-star-inserted.lm-theme.ng-tns-c1830893468-2
+gemini.google.com##.ng-star-inserted.lm-theme.ng-tns-c2077643527-2
 ! ---------- ChatGPT ----------
 chatgpt.com##.leading-none.text-sm.dark-oled\:text-token-text-tertiary.text-token-text-secondary.pointer-events-auto
 chatgpt.com##.md\:gap-8.md\:justify-between.md\:items-center.md\:flex-row.flex-col.grow.flex > div.flex-col.flex > div
@@ -85,12 +85,10 @@ chatgpt.com##.pointer-events-auto.dark-oled\:text-token-text-tertiary.text-token
 chatgpt.com##.text-wrap.text-sm.mb-6
 chatgpt.com##.pt-10.sm\:max-w-\[388px\].max-w-\[373px\].overflow-hidden.focus\:outline-hidden.flex-col.flex.shadow-long.rounded-2xl.rtl\:translate-x-1\/2.ltr\:-translate-x-1\/2.start-1\/2.text-start.w-full.h-full.row-start-2.row-auto.col-start-2.col-auto.relative.bg-token-bg-primary.popover
 chatgpt.com##.before\:starting\:opacity-0.dark\:before\:bg-black\/50.not-motion-reduce\:before\:duration-250.not-motion-reduce\:before\:transition.before\:backdrop-blur-\[1px\].before\:bg-gray-200\/50.before\:inset-0.before\:absolute.before\:starting\:backdrop-blur-0.z-50.inset-0.fixed
-! Added October 2026
 chatgpt.com##.xioohks.x8hofv0.xzyxkq6.x142x9wm.x1e2vg5v.xl56j7k.x4iywdk.x11t45mb.x1k046mz.xdt5ytf.xo2ubr0.x1qjc9v5.xfqlf79.x1m637zm.xe4fvub.x78zum5.xbs2zpe.xaiw7ct.xmkeg23.x1y0btm7.x1j6x5gx.xlac9o8.x1d5dutw
 chatgpt.com##.x13oi3eq.xmkeg23.x1y0btm7.x3fmiap.xlac9o8.xo57heo.x10br76f.x1a6c18u.x18360iy.xrvj5dj.xbs2zpe
 chatgpt.com##.x1w2vvpw.xidrzzu.xwgcxoh.x1b2iylo.x2b8uid.xnjsko4.xqc0jnf.x26vrf4.xvueqy4.x10im51j.xj65w1f.x1woxq5q.xl2ypbo.xmw94ff.xrnau4j.xh8yej3.x1a5r0i6.x1phugxf.x1udaksz.xth0x3u.xcs09ch.xtcsvct.x1glsy7n.x9onut.x13yhu5o > .xj65w1f.x1woxq5q.xl2ypbo.x1phugxf.x1udaksz.xth0x3u.xcs09ch.xtcsvct
 chatgpt.com##.xhtitgo.x7wzq59.x186rc58.xh8yej3.x7fd4wk > div > .x1w2vvpw.xidrzzu.xwgcxoh.x1b2iylo.x2b8uid.xnjsko4.xqc0jnf.x26vrf4.xvueqy4.x10im51j.xj65w1f.x1woxq5q.xl2ypbo.xmw94ff.xrnau4j.xh8yej3.x1a5r0i6.x1phugxf.x1udaksz.xth0x3u.xcs09ch.xtcsvct.x1glsy7n.x13yhu5o > .xj65w1f.x1woxq5q.xl2ypbo.x1phugxf.x1udaksz.xth0x3u.xcs09ch.xtcsvct
-
 ! ---------- Perplexity ----------
 www.perplexity.ai##.md\:pb-lg.md\:pt-lg.justify-center.flex-col.flex.grow.p-md
 www.perplexity.ai##.flex-col.flex.divide-subtlest.ring-subtlest.border-subtlest.border-t.w-screen.md\:grow-\[unset\].md\:w-\[unset\].rounded-none.grow.h-full
@@ -106,6 +104,18 @@ www.perplexity.ai##.backdrop-blur-xs.duration-200.ease-outExpo.fade-in.animate-i
 www.perplexity.ai##.duration-100.ease-in.fade-in.animate-in.right-0.left-0.bottom-0.fixed.flex-col.md\:max-h-\[96vh\].h-\[100dvh\].w-screen.justify-end.items-center.flex.to-transparent.from-60\%.from-base.bg-linear-to-t.fill-mode-both.overflow-y-auto.shadow-md
 www.perplexity.ai##.rounded-xl.bg-raised.\[\:where\(\&\>\:not\(\[hidden\]\)\~\:not\(\[hidden\]\)\)\]\:border-soft.ring-soft.border-soft.ease-out.duration-300.shadow-md.fade-in.animate-in.py-8.px-4
 www.perplexity.ai##.gap-2.items-center.flex-col.flex.bg-raised.shadow-md.forced-colors\:border-\[CanvasText\].forced-colors\:border.rounded-2xl.mb-4.md\:flex-row.w-full.relative.md\:gap-4.p-4.group
-! Added October 2026
 www.perplexity.ai##.md\:block.w-\[300px\].hidden.fixed.right-4.bottom-4
 www.perplexity.ai##.duration-100.ease-in.fade-in.animate-in.right-0.left-0.bottom-0.fixed.flex-col.md\:max-h-\[96vh\].h-\[100dvh\].w-screen.justify-end.items-center.flex.to-transparent.from-60\%.from-base.bg-linear-to-t.fill-mode-both.scrollbar-subtle.overflow-y-auto.shadow-md
+www.perplexity.ai##.gap-2.items-center.flex-col.flex.bg-raised.shadow-md.forced-colors\:border-\[CanvasText\].forced-colors\:border.rounded-2xl.md\:flex-row.w-full.relative.md\:gap-4.p-4.group
+gemini.google.com##.ng-star-inserted.lm-theme.ng-tns-c3929684291-2
+www.perplexity.ai##.md\:p-8.p-4.justify-center.flex-col.min-h-full.flex.overflow-y-auto.grow.w-full.relative
+www.perplexity.ai##.outline-hidden.w-\[100vw\].h-dvh.bg-transparent.flex-col.flex.pointer-events-auto.relative
+www.perplexity.ai##.opacity-70.bg-base.inset-0.absolute
+www.perplexity.ai##.pointer-events-auto.inset-0.fixed
+www.perplexity.ai##.outline-hidden.w-\[calc\(100vw-2\*var\(--spacing-8\)\)\].max-w-\[560px\].max-h-\[85vh\].shadow-md.rounded-2xl.bg-base.flex-col.flex.pointer-events-auto.relative
+www.perplexity.ai##.md\:p-8.pt-12.pb-4.px-4.justify-center.flex-col.min-h-full.flex.overflow-y-auto.grow.w-full.relative
+www.perplexity.ai##.outline-hidden.w-\[100vw\].h-dvh.bg-base.flex-col.flex.pointer-events-auto.relative
+! ---------- Twitch ----------
+twitch.tv#@#.social-media-link
+twitch.tv#@#.social-media-link__container
+twitch.tv#@#.social-media-link_external-link-icon
