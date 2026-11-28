@@ -66,6 +66,8 @@
 
 ## [URLvoid](https://github.com/alphaxleonidas/Scripts/raw/refs/heads/main/urlvoid-link-search.user.js)
 
+## [Remove AI Tracking](https://github.com/alphaxleonidas/Scripts/raw/refs/heads/main/remove-ai-tracking.user.js)
+
 ## [SearchEngineList](https://www.github.com/alphaxleonidas/Scripts/tree/main/searchenginelist.md)
 
 ## [Multi Search Bookmark](https://www.github.com/alphaxleonidas/Scripts/tree/main/multisearchbookmark.md)
