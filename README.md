@@ -68,6 +68,9 @@
 
 ## [Remove AI Tracking](https://github.com/alphaxleonidas/Scripts/raw/refs/heads/main/remove-ai-tracking.user.js)
 
+## [Perplexity + ChatGPT Fast Paste](https://github.com/alphaxleonidas/Scripts/raw/refs/heads/main/ai-fast-paste.user.js)
+
+
 ## [SearchEngineList](https://www.github.com/alphaxleonidas/Scripts/tree/main/searchenginelist.md)
 
 ## [Multi Search Bookmark](https://www.github.com/alphaxleonidas/Scripts/tree/main/multisearchbookmark.md)
