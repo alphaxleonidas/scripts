@@ -64,6 +64,8 @@
 
 ## [Gemini](https://github.com/alphaxleonidas/Scripts/raw/refs/heads/main/gemini-search-engine.user.js)
 
+## [AI Studio Google Tweaks](https://github.com/alphaxleonidas/Scripts/raw/refs/heads/main/google-ai-studio-tweaks.user.js)
+
 ## [Perplexity](https://github.com/alphaxleonidas/Scripts/raw/refs/heads/main/perplexity-repeat-signup.user.js)
 
 ## [URLvoid](https://github.com/alphaxleonidas/Scripts/raw/refs/heads/main/urlvoid-link-search.user.js)
