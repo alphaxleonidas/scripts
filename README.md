@@ -74,6 +74,9 @@
 
 ## [Perplexity + ChatGPT Fast Paste](https://github.com/alphaxleonidas/Scripts/raw/refs/heads/main/ai-fast-paste.user.js)
 
+## [Gemini Autoskip Signin Prompt](https://github.com/alphaxleonidas/Scripts/raw/refs/heads/main/gemini-autodismiss-signin.user.js)
+
+
 
 ## [SearchEngineList](https://www.github.com/alphaxleonidas/Scripts/tree/main/searchenginelist.md)
 
