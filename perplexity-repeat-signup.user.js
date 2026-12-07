@@ -13,6 +13,7 @@
 
   const REPEAT_MESSAGES = new Set([
     "Sign up and repeat your request.",
+    "Cadastre-se e repita sua solicitação.",
     "Registreeru ja esita oma päring uuesti.",
     "Regístrate y repite tu solicitud.",
     "Inscrivez-vous et répétez votre demande.",
