@@ -115,6 +115,13 @@ www.perplexity.ai##.pointer-events-auto.inset-0.fixed
 www.perplexity.ai##.outline-hidden.w-\[calc\(100vw-2\*var\(--spacing-8\)\)\].max-w-\[560px\].max-h-\[85vh\].shadow-md.rounded-2xl.bg-base.flex-col.flex.pointer-events-auto.relative
 www.perplexity.ai##.md\:p-8.pt-12.pb-4.px-4.justify-center.flex-col.min-h-full.flex.overflow-y-auto.grow.w-full.relative
 www.perplexity.ai##.outline-hidden.w-\[100vw\].h-dvh.bg-base.flex-col.flex.pointer-events-auto.relative
+! ---------- Twitter ----------
+x.com##.to-\(--x-bg-primary\)\/0.via-84\%.via-\(--x-bg-primary\)\/45.from-52\%.from-\(--x-bg-primary\).bg-linear-to-t.origin-bottom.-z-10.bottom-0.top-\[-72px\].inset-x-0.absolute.motion-reduce\:animate-enter-fade.motion-safe\:animate-enter-unfurl-y
+x.com##.\[--enter-delay\:0\.18s\].tracking-\[-0\.01em\].motion-reduce\:animate-enter-fade.motion-safe\:animate-enter-blur-rise.text-center.text-primary.font-bold.text-headline1.max-w-full
+x.com##.overflow-clip.max-w-full.px-6.w-full.active\:bg-btn-primary-pressed.aria-expanded\:bg-btn-primary-hover.hover\:bg-btn-primary-hover.text-inverted.bg-btn-primary.\[\&_svg\:not\(\[class\*\=\'size-\'\]\)\]\:size-6.text-headline2.h-12.transition-colors.x-button.group
+x.com##.\[--enter-delay\:0\.32s\].pb-\[calc\(max\(var\(--safe-area-bottom\)\,34px\)\)\].motion-reduce\:animate-enter-fade.motion-safe\:animate-enter-fade-rise
+x.com##.\[\:where\(\&\>\*\)\]\:shrink-0.max-sm\:\[\:where\(\&\>\*\)\]\:shrink.has-\[\[data-slot\=xds-modal-footer\]\]\:after\:hidden.after\:x-scroll-fade-end.after\:to-transparent.after\:from-\(--x-modal-bg\).after\:bg-linear-to-t.after\:shrink-0.after\:h-6.after\:-mt-6.after\:bottom-0.after\:sticky.after\:pointer-events-none.data-xds-modal-shrinking\:overflow-visible.has-\[\[data-slot\=xds-modal-footer\]\:focus-within\]\:scroll-pb-0.has-\[\[data-slot\=xds-modal-header\]\:focus-within\]\:scroll-pt-0.scroll-pb-\(--x-modal-footer-h\).scroll-pt-\(--x-modal-header-h\).outline-hidden.overscroll-none.overflow-y-auto.flex-col.origin-top.grow.min-h-0.flex.relative.x-scroll-fade-source
+x.com##.backdrop-blur-xs.starting\:opacity-0.max-sm\:bg-primary.data-starting-style\:opacity-0.sm\:data-ending-style\:ease-in.sm\:data-ending-style\:duration-100.data-ending-style\:opacity-0.sm\:ease-out.sm\:duration-150.transition-opacity.z-50.inset-0.fixed.pointer-events-auto.bg-overlay-normal
 ! ---------- Twitch ----------
 twitch.tv#@#.social-media-link
 twitch.tv#@#.social-media-link__container
