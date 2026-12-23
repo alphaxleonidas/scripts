@@ -37,6 +37,8 @@
 
 ## [Steam Autoexpand About](https://github.com/alphaxleonidas/Scripts/raw/refs/heads/main/steam-autoexpand-about.user.js)
 
+## [Epic Age Bypass](https://github.com/alphaxleonidas/Scripts/raw/refs/heads/main/epic-age-bypass.user.js)
+
 <!--
 ## [Dark Octotree](https://github.com/alphaxleonidas/Scripts/raw/refs/heads/main/octotree-dark.user.js[)
 -->
